@@ -1,0 +1,9 @@
+<div class="p-6">
+  <h2 class="text-lg mb-4">Reschedule Your Session</h2>
+  <form [formGroup]="rescheduleForm" (ngSubmit)="onSubmit()">
+    <label for="newDateTime">Select New Date & Time:</label>
+    <input type="datetime-local" id="newDateTime" formControlName="newDateTime" class="block my-2 p-2 border rounded" />
+    <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded">Reschedule</button>
+  </form>
+  <div *ngIf="message" class="mt-4 text-green-600">{{ message }}</div>
+</div>

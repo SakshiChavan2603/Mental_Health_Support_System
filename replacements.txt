@@ -1,0 +1,7 @@
+
+# Format: old_text==new_text
+
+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==REMOVED_OPENAI_KEY
+hf_==REMOVED_HF_TOKEN
+zvor teag apnp mwya==REMOVED_EMAIL_PASS
+Ghadage@73==REMOVED_MYSQL_PASS

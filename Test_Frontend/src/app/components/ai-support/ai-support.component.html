@@ -1,0 +1,71 @@
+<!-- 
+<header class="navbar">
+    <div class="logo">
+      <img src="assets/img/image.png" alt="MindMend Logo" class="logo-img" />
+      <h1>MindMend</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a routerLink="/virtual">Virtual Therapy</a></li>
+        <li><a routerLink="/mood-tracking">Mood Tracking</a></li>
+        <li><a routerLink="/ai-support">AI Support</a></li>
+        <button class="sign-in-btn" (click)="signOut()">Sign Out</button>
+      </ul>
+    </nav>
+  </header>
+<div class="chat-container">
+    <div class="chat-box">
+      <div *ngFor="let chat of chatHistory" class="message" [ngClass]="{ user: chat.sender === 'You', bot: chat.sender === 'MindMend AI' }">
+        <strong>{{ chat.sender }}:</strong> {{ chat.message }}
+      </div>
+    </div>
+  
+    <div class="chat-input">
+      <input type="text" [(ngModel)]="userMessage" placeholder="Ask something..." (keydown.enter)="sendMessage()" />
+      <button (click)="sendMessage()">Send</button>
+    </div>
+  </div>
+   -->
+   <header class="navbar">
+    <div class="logo">
+      <img src="assets/img/image.png" alt="MindMend Logo" class="logo-img" />
+      <h1>MindMend</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a routerLink="/virtual">Virtual Therapy</a></li>
+        <li><a routerLink="/mood-tracking">Mood Tracking</a></li>
+        <li><a routerLink="/ai-support">AI Support</a></li>
+        <button class="sign-in-btn" (click)="signOut()">Sign Out</button>
+      </ul>
+    </nav>
+  </header>
+  
+  <div class="chat-container">
+    <div class="chat-box">
+      <div
+        *ngFor="let chat of chatHistory"
+        class="message"
+        [ngClass]="{ user: chat.sender === 'You', bot: chat.sender === 'MindMend AI' }"
+      >
+        <div class="bubble">
+          <strong>{{ chat.sender }}:</strong>
+          <p>{{ chat.message }}</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="chat-input">
+      <input
+        type="text"
+        [(ngModel)]="userMessage"
+        placeholder="Type or speak something..."
+        (keydown.enter)="sendMessage()"
+      />
+      <button (click)="sendMessage()">Send</button>
+      <button class="mic-btn" (click)="startListening()" title="Speak">
+        🎤
+      </button>
+    </div>
+  </div>
+  

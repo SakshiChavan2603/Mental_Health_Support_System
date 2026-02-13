@@ -1,0 +1,514 @@
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 100px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    height: 35px;
+  }
+  
+  .navbar .logo {
+    display: flex;
+    align-items: center;
+    margin-right: 10px; /* Reduced margin-right for less distance */
+  }
+  
+  .navbar .logo-img {
+    width: 30px;
+    margin-right: 8px; /* Adjusted spacing between logo icon and text */
+  }
+  
+  .navbar h1 {
+    font-size: 20px;
+    color: #4a4a4a;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px; /* Reduced gap between navigation links */
+    margin-left: -550px; /* Moved links closer to the logo */
+    margin-top: 50px;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: #4a4a4a;
+    padding-bottom: -200px;
+  }
+  
+  .sign-in-btn {
+    background-color: #7a49ff;
+    color: #fff;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    /*margin-top: -300PX;*/
+    margin-left: -5px;
+    margin-bottom: 35px;
+  
+  }
+  
+  .sign-in-btn:hover {
+    background-color: #6a3fdc;
+  }
+  
+  
+  /* styles.css */
+  /* body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f8fc;
+      color: #333;
+    } */
+    
+    .container {
+      max-width: 2000px;
+      max-height: 10000px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f7f8fc;
+
+      text-align: center;
+    }
+    
+    h1 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+    
+    p {
+      color: #666;
+    }
+    
+    .mood-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.mood-questions, .mood-graph {
+  flex: 1;
+  min-width: 350px;
+}
+
+.mood-questions {
+  max-width: 600px;
+}
+
+.mood-graph {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+#moodChart {
+  width: 100% !important;
+  max-width: 600px;
+  height: auto !important;
+}
+  
+  
+  
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+    }
+    
+    .mood-insights {
+        background-color: #f7f8fc;
+      padding: 20px;
+      max-width: 2000px;
+      max-height: 2000px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    .mood-insights h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    
+    .insights {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    
+    .insight-card {
+      background-color: #f9f9f9;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      flex: 1;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    
+    .insight-card h3 {
+      margin-top: 10px;
+      color: #333;
+    }
+    
+    .insight-card p {
+      margin-top: 5px;
+      color: #666;
+    }
+    
+    .icon {
+      font-size: 2rem;
+      color: #ffcc00;
+    }
+    
+    @media (max-width: 768px) {
+      .insights {
+        flex-direction: column;
+      }
+    }
+    /* Footer Styling */
+  
+  .footer {
+    background-color: #101827;
+    color: #ffffff;
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .footer-column {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-logo img {
+    width: 30px;
+    height: 35px;
+  }
+  
+  .footer h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+  }
+  
+  .footer p,
+  .footer a {
+    font-size: 0.9rem;
+    color: #cccccc;
+    line-height: 1.6;
+  }
+  
+  .footer a:hover {
+    color: #9b59b6;
+    
+  }
+  
+  .footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer ul li {
+    margin-bottom: 10px;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .social-icons a {
+    font-size: 1.2rem;
+    color: #cccccc;
+    transition: color 0.3s;
+  }
+  
+  .social-icons a:hover {
+    color: #9b59b6;
+  }
+  
+.quiz-graph-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: nowrap; /* 🛑 Important: prevents wrapping */
+  padding: 20px;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+.quiz-section, .chart-section {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.quiz-section {
+  flex: 1 1 55%;
+  max-width: 55%;
+}
+
+.chart-section {
+  flex: 1 1 45%;
+  max-width: 45%;
+}
+.mood-graph {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.8); /* light background overlay */
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: 20px auto;
+}
+.mood-graph canvas {
+  width: 100% !important;
+  height: 300px !important;
+}
+
+
+.chart-section {
+  flex: 1 1 40%;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+canvas {
+  width: 100% !important;
+  height: auto !important;
+}
+
+.quiz-question {
+  margin-bottom: 20px;
+}
+
+.quiz-options label {
+  display: block;
+  margin: 5px 0;
+}
+
+.submit-button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.result-container {
+  margin-top: 20px;
+}
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #666666;
+    border-top: 1px solid #333333;
+    padding-top: 10px;
+    list-style: none;
+  }
+  .footer ul li a {
+    text-decoration: none;
+  }
+
+  .palette {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.color-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-rows: repeat(6, auto);
+  gap: 5px;
+  justify-content: center;
+}
+
+.grid-row {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  gap: 5px;
+}
+
+.grid-cell {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+#sub{
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #9674cc, #e764bb);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+#sub:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(123, 47, 247, 0.4);
+}
+/* Mood Quiz Questions */
+.quiz-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.quiz-question {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.quiz-question h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.quiz-options label {
+  display: block;
+  background: #f0f0f0;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quiz-options input[type="radio"] {
+  margin-right: 10px;
+}
+
+.quiz-options label:hover {
+  background-color: #e1dbf5;
+}
+
+/* Submit Button */
+.submit-button {
+  display: block;
+  margin: 30px auto 20px auto;
+  padding: 12px 30px;
+  background-color: #7a49ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #5e35b1;
+  transform: scale(1.05);
+}
+
+/* Chart Container */
+#moodChart {
+  margin-top: 30px;
+  max-height: 300px;
+}
+.result-container {
+  margin-top: 20px;
+  padding: 10px;
+  border: 2px solid #cfcfcf;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+.chart-section {
+  width: 100%;
+  max-width: 600px;
+  padding: 1rem;
+}
+
+canvas#moodChart {
+  width: 100% !important;
+  height: 300px !important;
+}
+
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.button-group button {
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #7a49ff, #9d61f7);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.button-group button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(123, 47, 247, 0.3);
+}
+
+
+  
+  
+  

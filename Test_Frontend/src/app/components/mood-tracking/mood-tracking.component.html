@@ -1,0 +1,119 @@
+<header class="navbar">
+  <div class="logo">
+    <img src="assets/img/image.png" alt="MindMend Logo" class="logo-img">
+    <h1>MindMend</h1>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a routerLink="/virtual">Virtual Therapy</a></li>
+      <li><a routerLink="/mood-tracking">Mood Tracking</a></li>
+      <li><a routerLink="/ai-support">AI Support</a></li>
+      <button class="sign-in-btn" (click)="signOut()">Sign Out</button>
+    </ul>
+  </nav>
+</header>
+
+<!-- Wrapper -->
+<div class="quiz-graph-wrapper">
+  <!-- Left: Quiz -->
+  <div class="quiz-section">
+    <form *ngIf="!showResult">
+      <div class="quiz-question">
+        <h3>Q{{ currentIndex + 1 }}. {{ questions[currentIndex].text }}</h3>
+        <div *ngFor="let option of questions[currentIndex].options" class="quiz-options">
+          <label>
+            <input
+              type="radio"
+              [name]="'q' + currentIndex"
+              [value]="option.score"
+              (change)="onAnswerSelected(currentIndex, option.score)"
+              [checked]="questions[currentIndex].selected === option.score"
+            />
+            {{ option.label }}
+          </label>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button type="button" (click)="nextQuestion()">Next</button>
+        <button type="button" (click)="submitMoodQuiz()">Submit</button>
+      </div>
+    </form>
+
+    <!-- Mood Result (Only after submit) -->
+    <div *ngIf="showResult" class="result-container">
+      <h2>Your Mood: {{ result }}
+        <span *ngIf="result === 'Happy'">😊</span>
+        <span *ngIf="result === 'Neutral'">😐</span>
+        <span *ngIf="result === 'Stressed'">😧</span>
+      </h2>
+    </div>
+  </div>
+
+  <!-- Right: Chart -->
+  <div class="chart-section">
+    <canvas id="moodChart"></canvas>
+  </div>
+</div>
+
+<!-- Mood Insights Section -->
+<div class="mood-insights">
+  <h2>Mood Insights</h2>
+  <div class="insights">
+    <div class="insight-card">
+      <div class="icon">☀️</div>
+      <h3>Morning Moods</h3>
+      <p>Your mood tends to be highest in the morning hours</p>
+    </div>
+    <div class="insight-card">
+      <div class="icon">🌙</div>
+      <h3>Evening Patterns</h3>
+      <p>Consider relaxation techniques for better evening moods</p>
+    </div>
+    <div class="insight-card">
+      <div class="icon">📅</div>
+      <h3>Weekly Overview</h3>
+      <p>Your mood has improved by 20% this week</p>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <div class="footer-logo">
+        <img src="assets/img/footer-logo.png" alt="MindMend Logo">
+        <h2>MindMend</h2>
+      </div>
+      <p>Empowering mental wellness through technology and professional support.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Virtual Therapy</a></li>
+        <li><a href="#">Mood Tracking</a></li>
+        <li><a href="#">AI Support</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h3>Connect With Us</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 MindMend. All rights reserved.</p>
+  </div>
+</footer>

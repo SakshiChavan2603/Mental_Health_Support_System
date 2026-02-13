@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Angular build files
+dist/
+.angular/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
